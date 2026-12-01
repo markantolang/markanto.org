@@ -44,8 +44,8 @@ Run from `site/`:
       - `packages.md` — the API surface (`parse` / `format` / `validate` /
         `checkCanonical` / `adoptDocument`) and the CLI (`markanto
         check | format | adopt <file> [--check|--stdout|--strict]`).
-- [ ] **npm.** `npm view @markantolang/parser version` is `0.3.0` and it is the
-      `latest` dist-tag. The install command on the site
+- [ ] **npm.** `npm view @markantolang/parser version` is the release that
+      `sources.reference.ref` names, and it is the `latest` dist-tag. The install command on the site
       (`npm install @markantolang/parser`) works from a clean directory.
 - [ ] **Links.** No internal link points at a removed page. External links
       resolve: the GitHub repo, `/blob/main/...` doc links, npm, releases.

@@ -17,7 +17,7 @@ commitment.
 npm install @markantolang/parser
 ```
 
-Zero runtime dependencies. ES modules with type declarations, Node &ge; 18.20
+Zero runtime dependencies. ES modules with type declarations, Node.js &ge; 24.18.0
 and Bun. The `markanto` command-line tool is bundled.
 
 ## Quickstart
@@ -104,7 +104,8 @@ failing an unattended import.
   vendored CommonMark 0.31.2 / GFM 0.29-gfm suites, hand-curated fixtures, a
   property soak, and independent reviews — of the
   whole repository for 0.1.0, which returned a SHIP / FREEZE verdict, and of
-  the 0.2.0 and 0.3.0 changes.
+  the 0.2.0, 0.3.0 and 0.4.0 changes. Since 0.4.0 parsing and formatting run in
+  linear time under a work budget.
 
 The implementation, the corpus, and the design record are in
 [github.com/markantolang/markanto-js](https://github.com/markantolang/markanto-js).
