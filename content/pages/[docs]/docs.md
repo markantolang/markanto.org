@@ -1,6 +1,6 @@
 ---
 title: Docs
-description: The Markanto 0.3.0 specification, the semantic AST, the design decisions, and the reference implementation.
+description: The Markanto 0.3.1 specification, the semantic AST, the design decisions, and the reference implementation.
 urlPath: /docs/
 template: page
 type: page
@@ -28,13 +28,13 @@ back out. Three laws hold:
 
 ## Specification
 
-- **[Specification — 0.3.0](/spec/)** — the normative document: syntax,
+- **[Specification — 0.3.1](/spec/)** — the normative document: syntax,
   semantics, the canonicity laws, the AST, and the block and inline
-  grammars. English is the normative edition. The 0.3.0 language line is
-  frozen: the contract does not change within it. Every version is a tag of
+  grammars. English is the normative edition. A version is frozen: its
+  contract never changes, and a later version is a new tag of
   [markantolang/spec](https://github.com/markantolang/spec); the
-  [0.2.0](/spec/0.2.0/) and [0.1.0](/spec/0.1.0/) specifications stay as
-  they were.
+  [0.3.0](/spec/0.3.0/), [0.2.0](/spec/0.2.0/) and [0.1.0](/spec/0.1.0/)
+  specifications stay as they were.
 - **[`src/ast.ts`](https://github.com/markantolang/markanto-js/blob/main/src/ast.ts)**
   — the normative shape of the semantic AST: the TypeScript type of every
   node. Source positions are not part of it.
