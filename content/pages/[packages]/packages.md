@@ -95,16 +95,16 @@ failing an unattended import.
 
 ## Status
 
-- **Specification — 0.3.1, frozen.** A version never changes; a later one is
-  a new tag. [0.3.0](/spec/0.3.0/), [0.2.0](/spec/0.2.0/) and
-  [0.1.0](/spec/0.1.0/) stay as they were.
+- **Specification — 0.3.2, frozen.** A version never changes; a later one is
+  a new tag. [0.3.1](/spec/0.3.1/), [0.3.0](/spec/0.3.0/),
+  [0.2.0](/spec/0.2.0/) and [0.1.0](/spec/0.1.0/) stay as they were.
 - **TypeScript reference implementation** — parser, canonical formatter,
   validator, `adopt`, and CLI, verified against a conformance corpus
   (each case run in normal and strict mode), a compatibility report over the
   vendored CommonMark 0.31.2 / GFM 0.29-gfm suites, hand-curated fixtures, a
   property soak, and independent reviews — of the
   whole repository for 0.1.0, which returned a SHIP / FREEZE verdict, and of
-  the 0.2.0, 0.3.0, 0.4.0 and 0.5.0 changes. Since 0.4.0 parsing and formatting
+  the 0.2.0, 0.3.0, 0.4.0, 0.5.0 and 0.5.1 changes. Since 0.4.0 parsing and formatting
   run in linear time under a work budget; since 0.5.0 `format` reads back what
   it writes.
 

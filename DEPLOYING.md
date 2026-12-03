@@ -52,7 +52,7 @@ Run from `site/`:
       resolve: the GitHub repo, `/blob/main/...` doc links, npm, releases.
 - [ ] **Both themes.** Dark is the default; the toggle still reaches light;
       `theme-color` matches (`#1a1a19` / `#f3f0e6`).
-- [ ] **Build clean.** 8 pages, 7 sitemap URLs, no OG / logo warnings.
+- [ ] **Build clean.** 9 pages, 8 sitemap URLs, no OG / logo warnings.
 
 ## Release order (publish before deploy)
 
