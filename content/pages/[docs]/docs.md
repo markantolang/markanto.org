@@ -1,6 +1,6 @@
 ---
 title: Docs
-description: The Markanto 0.3.2 specification, the semantic AST, the design decisions, and the reference implementation.
+description: The Markanto 0.6.0 specification, the guide for Markdown writers, the tree, and the reference implementation.
 urlPath: /docs/
 template: page
 type: page
@@ -20,7 +20,8 @@ and removes the lenient output. The parser accepts the loose Markdown people
 actually write; the formatter then has exactly one way to write each construct
 back out. Three laws hold:
 
-1. `parse(format(doc))` is semantically equal to `doc`.
+1. Where `format(doc)` gives `ok`, `parse` reads its text back as `doc`; where
+  a tree has no such writing, `format` says `differs`.
 2. `format` is idempotent — running it twice changes nothing the first run
   didn't.
 3. Non-canonical and canonical spellings of the same meaning parse to the
@@ -28,46 +29,29 @@ back out. Three laws hold:
 
 ## Specification
 
-- **[Specification — 0.3.2](/spec/)** — the normative document: syntax,
-  semantics, the canonicity laws, the AST, and the block and inline
-  grammars. English is the normative edition. A version is frozen: its
-  contract never changes, and a later version is a new tag of
+- **[Specification — 0.6.0](/spec/)** — the normative document: CommonMark
+  0.31.2 with the GFM extensions, the exceptions it names, and Markanto's own
+  constructs, with their tree and their canonical writing. A version is
+  frozen: its contract never changes, and a later version is a new tag of
   [markantolang/spec](https://github.com/markantolang/spec); the
-  [0.3.1](/spec/0.3.1/), [0.3.0](/spec/0.3.0/), [0.2.0](/spec/0.2.0/) and
-  [0.1.0](/spec/0.1.0/) specifications stay as they were.
-- **[`src/ast.ts`](https://github.com/markantolang/markanto-js/blob/main/src/ast.ts)**
-  — the normative shape of the semantic AST: the TypeScript type of every
-  node. Source positions are not part of it.
-- **[`docs/PARSER_CONTRACT.md`](https://github.com/markantolang/markanto-js/blob/main/docs/PARSER_CONTRACT.md)**
-  — the operational contract: result shapes, resource budgets, and the
-  source-annotation sidecar. Not language semantics.
-
-## Design
-
-- **[`docs/DESIGN_DECISIONS.md`](https://github.com/markantolang/markanto-js/blob/main/docs/DESIGN_DECISIONS.md)**
-  — the load-bearing language and API decisions, each with its rationale.
-- **[`docs/DESIGN_PROCESS.md`](https://github.com/markantolang/markanto-js/blob/main/docs/DESIGN_PROCESS.md)**
-  — a short account of how 0.1.0 was designed, built, and independently
-  reviewed.
-- **[`docs/EVOLUTION_V053_TO_010.md`](https://github.com/markantolang/markanto-js/blob/main/docs/EVOLUTION_V053_TO_010.md)**
-  — every construct kept, changed, or removed between the 0.5.3-era drafts
-  and the 0.1.0 baseline, and why. The version number was lowered on purpose
-  to mark the new stable line.
-- **[`docs/COMMONMARK_DIVERGENCE.md`](https://github.com/markantolang/markanto-js/blob/main/docs/COMMONMARK_DIVERGENCE.md)**
-  — every intentional deviation from CommonMark 0.31.2 and GFM 0.29-gfm,
-  with the conformance-harness expectation for each construct.
+  [0.3.2](/spec/0.3.2/), [0.3.1](/spec/0.3.1/), [0.3.0](/spec/0.3.0/),
+  [0.2.0](/spec/0.2.0/) and [0.1.0](/spec/0.1.0/) specifications stay as
+  they were.
+- **[Changes from 0.3.2](https://github.com/markantolang/spec/blob/v0.6.0/spec.md#changes-from-032)**
+  — what reads differently in 0.6.0.
+- **[Markanto for Markdown writers](https://github.com/markantolang/spec/blob/v0.6.0/guide.md)**
+  — the guide.
+- **[`src/ast.ts`](https://github.com/markantolang/markanto-js/blob/v0.6.0/src/ast.ts)**
+  — the shape of the tree: the TypeScript type of every node. Source
+  positions are not part of it.
 
 ## Implementation
 
 - **Reference implementation:** [`@markantolang/parser`](/packages/) — the
-  tolerant parser, the canonical formatter, the pure-function AST validator,
-  ID adoption, and the `markanto` CLI. Zero runtime dependencies.
-- **[`docs/IMPLEMENTATION.md`](https://github.com/markantolang/markanto-js/blob/main/docs/IMPLEMENTATION.md)**
-  — the compact implementation contract;
-  **[`docs/PORTABILITY.md`](https://github.com/markantolang/markanto-js/blob/main/docs/PORTABILITY.md)**
-  — the rules that keep the architecture portable to Rust.
-- **Conformance corpus:**
-  [`test/fixtures/`](https://github.com/markantolang/markanto-js/tree/main/test/fixtures)
-  — implementation-independent JSON test cases, each run in normal and
-  strict mode with its AST snapshot and canonical output pinned. See
-  [`docs/CONFORMANCE.md`](https://github.com/markantolang/markanto-js/blob/main/docs/CONFORMANCE.md).
+  reader, the canonical writer, the validator, and the `markanto` CLI. Zero
+  runtime dependencies.
+- **[`README.md`](https://github.com/markantolang/markanto-js/blob/v0.6.0/README.md)**
+  — how to use it: results, strict mode, limits, positions.
+- **[`CHANGELOG.md`](https://github.com/markantolang/markanto-js/blob/v0.6.0/CHANGELOG.md)**
+  — what changed for programs, and the forms to look at before you format
+  documents written for 0.5.

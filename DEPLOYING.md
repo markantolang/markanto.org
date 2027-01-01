@@ -34,17 +34,18 @@ Run from `site/`:
       [markantolang/spec](https://github.com/markantolang/spec) at the tags
       `sources` in `config.lima` names, read from `~/dev/markanto/spec`; a new
       version is a new `ref` there, never an edit here.
-- [ ] **Numbers from markanto-js.** The package's version and the corpus, test,
-      CommonMark, soak and limit figures come from `docs/facts.lima` of markanto-js at
+- [ ] **Numbers from markanto-js.** The package's version and the example,
+      CommonMark, GFM and limit figures come from `docs/facts.lima` of markanto-js at
       the commit `sources.reference.ref` in `config.lima` names, read by the
       templates as `site.data.markanto`; the site states none by hand. For a new
       release: `bun scripts/facts.ts` runs there with the release commit, and
       `ref` is set to the release tag. The language version in those facts is
       the newest specification markanto-js vendors; `sources.spec.ref` names
-      the same tag. The reserved wrapper tags (3) are the language's too.
+      the same tag.
       - `packages.md` — the API surface (`parse` / `format` / `validate` /
-        `checkCanonical` / `adoptDocument`) and the CLI (`markanto
-        check | format | adopt <file> [--check|--stdout|--strict]`).
+        `definitions`) and the CLI (`markanto check [--strict]` and
+        `markanto format [--check|--stdout]`), as the package's README at
+        `sources.reference.ref` has them.
 - [ ] **npm.** `npm view @markantolang/parser version` is the release that
       `sources.reference.ref` names, and it is the `latest` dist-tag. The install command on the site
       (`npm install @markantolang/parser`) works from a clean directory.
@@ -52,7 +53,7 @@ Run from `site/`:
       resolve: the GitHub repo, `/blob/main/...` doc links, npm, releases.
 - [ ] **Both themes.** Dark is the default; the toggle still reaches light;
       `theme-color` matches (`#1a1a19` / `#f3f0e6`).
-- [ ] **Build clean.** 9 pages, 8 sitemap URLs, no OG / logo warnings.
+- [ ] **Build clean.** 10 pages, 9 sitemap URLs, no OG / logo warnings.
 
 ## Release order (publish before deploy)
 
