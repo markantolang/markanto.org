@@ -1,6 +1,6 @@
 ---
 title: Docs
-description: The Markanto 0.6.0 specification, the guide for Markdown writers, the tree, and the reference implementation.
+description: The Markanto 0.6.1 specification, the guide for Markdown writers, the tree, and the reference implementation.
 urlPath: /docs/
 template: page
 type: page
@@ -29,19 +29,19 @@ back out. Three laws hold:
 
 ## Specification
 
-- **[Specification — 0.6.0](/spec/)** — the normative document: CommonMark
+- **[Specification — 0.6.1](/spec/)** — the normative document: CommonMark
   0.31.2 with the GFM extensions, the exceptions it names, and Markanto's own
   constructs, with their tree and their canonical writing. A version is
   frozen: its contract never changes, and a later version is a new tag of
   [markantolang/spec](https://github.com/markantolang/spec); the
-  [0.3.2](/spec/0.3.2/), [0.3.1](/spec/0.3.1/), [0.3.0](/spec/0.3.0/),
-  [0.2.0](/spec/0.2.0/) and [0.1.0](/spec/0.1.0/) specifications stay as
-  they were.
+  [0.6.0](/spec/0.6.0/), [0.3.2](/spec/0.3.2/), [0.3.1](/spec/0.3.1/),
+  [0.3.0](/spec/0.3.0/), [0.2.0](/spec/0.2.0/) and [0.1.0](/spec/0.1.0/)
+  specifications stay as they were.
 - **[Changes from 0.3.2](https://github.com/markantolang/spec/blob/v0.6.0/spec.md#changes-from-032)**
   — what reads differently in 0.6.0.
-- **[Markanto for Markdown writers](https://github.com/markantolang/spec/blob/v0.6.0/guide.md)**
+- **[Markanto for Markdown writers](https://github.com/markantolang/spec/blob/v0.6.1/guide.md)**
   — the guide.
-- **[`src/ast.ts`](https://github.com/markantolang/markanto-js/blob/v0.6.0/src/ast.ts)**
+- **[`src/ast.ts`](https://github.com/markantolang/markanto-js/blob/v0.6.1/src/ast.ts)**
   — the shape of the tree: the TypeScript type of every node. Source
   positions are not part of it.
 
@@ -50,8 +50,8 @@ back out. Three laws hold:
 - **Reference implementation:** [`@markantolang/parser`](/packages/) — the
   reader, the canonical writer, the validator, and the `markanto` CLI. Zero
   runtime dependencies.
-- **[`README.md`](https://github.com/markantolang/markanto-js/blob/v0.6.0/README.md)**
+- **[`README.md`](https://github.com/markantolang/markanto-js/blob/v0.6.1/README.md)**
   — how to use it: results, strict mode, limits, positions.
-- **[`CHANGELOG.md`](https://github.com/markantolang/markanto-js/blob/v0.6.0/CHANGELOG.md)**
+- **[`CHANGELOG.md`](https://github.com/markantolang/markanto-js/blob/v0.6.1/CHANGELOG.md)**
   — what changed for programs, and the forms to look at before you format
   documents written for 0.5.

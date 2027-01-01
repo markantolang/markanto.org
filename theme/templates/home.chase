@@ -139,7 +139,7 @@
             <div class="ledger-row"><strong>GFM { site.data.markanto.gfm.version }</strong><span class="measure">{ site.data.markanto.gfm.examples | number('en-US') }<small>examples · { site.data.markanto.gfm.own_constructs } with a construct of Markanto&rsquo;s own</small></span></div>
             <div class="ledger-row"><strong>Runtime dependencies</strong><span class="measure">{ site.data.markanto.package.runtime_dependencies }<small>root entry point</small></span></div>
           </div>
-          <p class="ledger-note">What changed from 0.3.2 is in the <a href="https://github.com/markantolang/spec/blob/v{ site.data.markanto.language.version }/spec.md#changes-from-032">specification</a>, and what changed for programs in the <a href="https://github.com/markantolang/markanto-js/blob/v{ site.data.markanto.package.version }/CHANGELOG.md">changelog</a> of the package.</p>
+          <p class="ledger-note">What changed from 0.3.2 is in the <a href="https://github.com/markantolang/spec/blob/v0.6.0/spec.md#changes-from-032">specification of 0.6.0</a>, and what changed for programs in the <a href="https://github.com/markantolang/markanto-js/blob/v{ site.data.markanto.package.version }/CHANGELOG.md">changelog</a> of the package.</p>
         </div>
       </div>
     </section>

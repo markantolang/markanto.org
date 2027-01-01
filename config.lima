@@ -42,14 +42,14 @@ sources:
   # The numbers of the reference implementation, docs/facts.lima at a commit: templates read them as site.data.markanto.
   reference:
     repository: https://github.com/markantolang/markanto-js
-    ref: v0.6.0
+    ref: v0.6.1
     checkout: ~/dev/markanto/markanto-js
     path: docs
     data:
       markanto: facts.lima
   spec:
     repository: https://github.com/markantolang/spec
-    ref: v0.6.0
+    ref: v0.6.1
     checkout: ~/dev/markanto/spec
     root: pages
     urlPath: /spec/
@@ -57,7 +57,21 @@ sources:
       spec:
         urlPath: /spec/
         linktext: Specification
-        description: Markanto 0.6.0 — the normative specification. CommonMark 0.31.2 with the GFM extensions, and Markanto's own constructs.
+        description: Markanto 0.6.1 — the normative specification. CommonMark 0.31.2 with the GFM extensions, and Markanto's own constructs.
+        template: spec
+        type: page
+  spec-0-6-0:
+    repository: https://github.com/markantolang/spec
+    ref: v0.6.0
+    frozen: true
+    checkout: ~/dev/markanto/spec
+    root: pages
+    urlPath: /spec/0.6.0/
+    pages:
+      spec:
+        urlPath: /spec/0.6.0/
+        linktext: Specification 0.6.0
+        description: Markanto 0.6.0 — the frozen specification before 0.6.1.
         template: spec
         type: page
   spec-0-3-2:

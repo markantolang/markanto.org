@@ -53,7 +53,7 @@ gives a warning with its code and its place in the source.
 Every result has a `status`: `ok`, or `resource` when a limit ran out, and
 `invalid` or `differs` from `format` and `validate`. Positions stand beside the
 tree, not in it. The tree is plain data, described in
-[`src/ast.ts`](https://github.com/markantolang/markanto-js/blob/v0.6.0/src/ast.ts)
+[`src/ast.ts`](https://github.com/markantolang/markanto-js/blob/v0.6.1/src/ast.ts)
 and exported as TypeScript types. It is not safe HTML: raw HTML stands in it as
 `htmlBlock` and `htmlInline`, and a `url` can be any address.
 
@@ -72,8 +72,8 @@ could not do its work. Front matter at the start of a file stays as it is.
 
 ## Status
 
-- **Specification — 0.6.0, frozen.** A version never changes; a later one is a
-  new tag. [0.3.2](/spec/0.3.2/), [0.3.1](/spec/0.3.1/),
+- **Specification — 0.6.1, frozen.** A version never changes; a later one is a
+  new tag. [0.6.0](/spec/0.6.0/), [0.3.2](/spec/0.3.2/), [0.3.1](/spec/0.3.1/),
   [0.3.0](/spec/0.3.0/), [0.2.0](/spec/0.2.0/) and [0.1.0](/spec/0.1.0/)
   stay as they were.
 - **TypeScript reference implementation** — the reader is a port of
@@ -83,6 +83,6 @@ could not do its work. Front matter at the start of a file stays as it is.
   documents.
 
 What to change in a program written for 0.5 is in the
-[changelog](https://github.com/markantolang/markanto-js/blob/v0.6.0/CHANGELOG.md).
+[changelog](https://github.com/markantolang/markanto-js/blob/v0.6.1/CHANGELOG.md).
 The implementation is in
 [github.com/markantolang/markanto-js](https://github.com/markantolang/markanto-js).
