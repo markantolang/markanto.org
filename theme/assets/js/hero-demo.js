@@ -65,7 +65,7 @@
       .then(function () { return typeStr(CANON, 100); })
       .then(function () { return wait(450); })
       .then(function () {
-        setVerdict('CANONICAL · 0 diagnostics', false);
+        setVerdict('CANONICAL · 0 warnings', false);
         sample.classList.remove('is-typing'); // caret stays, keeps blinking
       });
   }

@@ -1,6 +1,6 @@
 ---
 title: Markanto
-description: Markdown stays nice, and becomes reliable — a Markdown variant for robust, canonical, agent-ready documents, with one canonical form per meaning.
+description: "Markanto is CommonMark with GitHub's extensions, plus ids, containers, formulas and media. It reads as a typed tree and is written in one canonical form."
 urlPath: /
 template: home
 type: page

@@ -7,9 +7,9 @@ site:
     language: en
     locale: en_US
     title: Markanto
-    claim: A Markdown variant with one canonical form per meaning.
-    tagline: A Markdown variant that reads familiar Markdown tolerantly, gives it a strict semantic structure, and serialises exactly one canonical form per meaning.
-    description: "Markanto is a Markdown variant for robust, canonical, agent-ready documents: tolerant parsing, a strict semantic AST, and one canonical form per meaning."
+    claim: Markdown for documents that people, apps and AI read and write.
+    tagline: "CommonMark with GitHub's extensions, constructs of its own for documents, a typed tree and one canonical form."
+    description: "Markanto is CommonMark with GitHub's extensions, plus ids, containers, formulas and media. It reads as a typed tree and is written in one canonical form."
 
 typography:
   enabled: true
@@ -139,7 +139,7 @@ packages:
     install: npm install @markantolang/parser
     url: https://www.npmjs.com/package/@markantolang/parser
     linkText: npmjs.com/package/@markantolang/parser
-    desc: 'The reference implementation: tolerant parser, canonical formatter, semantic-AST validator, and the markanto CLI. Zero runtime dependencies; ES modules with type declarations.'
+    desc: 'The reference implementation: a parser, a canonical formatter, a validator for trees that you build or change, and the markanto command. Zero runtime dependencies; an ES module with type declarations.'
 
 metadata:
 

@@ -6,9 +6,8 @@ template: page
 type: page
 ---
 Markanto's specification is written to be implementation-language-agnostic.
-TypeScript is the reference implementation: it defines the tree and the
-canonical writing that any other implementation would be checked against. A Rust port is a deliberately kept-open option, not a current
-commitment.
+The specification decides, and the TypeScript package follows it: its tests
+run every example of the specification.
 
 ## Install
 

@@ -5,9 +5,9 @@ urlPath: /docs/
 template: page
 type: page
 ---
-Markanto reads familiar Markdown tolerantly, models it in a strict,
-unambiguous AST, and serialises it canonically: there is exactly one canonical
-form per meaning. That single property is what makes reformatting idempotent,
+Markanto is CommonMark with GitHub's extensions, and constructs of its own
+beside them. Every text reads as a typed tree, and is written in one canonical
+form. That single property is what makes reformatting idempotent,
 keeps diffs minimal, and lets two authors who mean the same thing produce
 identical bytes.
 
